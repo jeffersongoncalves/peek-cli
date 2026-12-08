@@ -6,6 +6,9 @@
 
 # Peek CLI
 
+> [!WARNING]
+> **Abandoned.** peek-cli is replaced by **[peek-rust](https://github.com/jeffersongoncalves/peek-rust)**: the same `peek` command as one native binary, no PHP needed, reading the same `~/.peek-cli/config.json` profiles. Install it with `scoop bucket add peek-rust https://github.com/jeffersongoncalves/peek-rust` then `scoop install peek-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/peek-rust/releases). Run `composer global remove jeffersongoncalves/peek-cli` first so the two `peek` commands don't clash. This repository is archived and gets no more updates.
+
 <p align="center">
   <a href="https://github.com/jeffersongoncalves/peek-cli/actions"><img src="https://github.com/jeffersongoncalves/peek-cli/actions/workflows/tests.yml/badge.svg" alt="Tests" /></a>
   <a href="https://packagist.org/packages/jeffersongoncalves/peek-cli"><img src="https://img.shields.io/packagist/dt/jeffersongoncalves/peek-cli" alt="Total Downloads" /></a>

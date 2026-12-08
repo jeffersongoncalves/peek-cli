@@ -4,6 +4,7 @@
     "keywords": ["cli", "laravel-zero", "console"],
     "homepage": "https://github.com/jeffersongoncalves/peek-cli",
     "type": "project",
+    "abandoned": true,
     "license": "MIT",
     "authors": [
         {
